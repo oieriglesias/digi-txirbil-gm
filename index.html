@@ -9,23 +9,92 @@
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
 
-  <!-- CABECERA Y MENÚ (Sprint 1: añadid aquí los enlaces a vuestras páginas) -->
+  <!-- CABECERA -->
   <header class="bg-slate-900 text-white">
     <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
       <a href="index.html" class="font-bold text-lg">TXIRBIL <span class="text-amber-400">Taller Conectado</span></a>
-      <nav class="text-sm text-slate-300">Menú en construcción</nav>
+      <span class="text-sm text-slate-300">Mecanizado de precisión</span>
     </div>
   </header>
 
-  <!-- CONTENIDO PROVISIONAL (Sprint 1: sustituidlo por vuestra portada) -->
-  <main class="flex-1 max-w-5xl mx-auto px-4 py-16">
-    <p class="uppercase tracking-widest text-sm text-slate-500">Mecanizado de precisión desde 1994</p>
-    <h1 class="text-4xl font-bold mt-2">Bienvenido al taller conectado de TXIRBIL</h1>
-    <p class="mt-4 text-lg text-slate-600 max-w-2xl">
-      Esta web mostrará cómo la nube y las tecnologías digitales ayudan a un taller de mecanizado:
-      partes de trabajo digitales, máquinas conectadas y propuestas de mejora.
-    </p>
-    <p class="mt-8 text-xs text-slate-400">Página provisional de la plantilla de clase.</p>
+  <main class="flex-1">
+    <!-- PRESENTACIÓN PRINCIPAL -->
+    <section class="max-w-5xl mx-auto px-4 py-12 md:py-16">
+      <div class="grid gap-8 md:grid-cols-2 md:items-center">
+        <div>
+          <p class="uppercase tracking-widest text-sm font-semibold text-amber-600">
+            Quiénes somos
+          </p>
+          <h1 class="text-4xl md:text-5xl font-bold mt-3 text-slate-900">
+            TXIRBIL Mecanizados S.L.
+          </h1>
+          <p class="mt-5 text-lg text-slate-600">
+            Somos una empresa fundada en 2012 y ubicada en Vitoria-Gasteiz.
+            Fabricamos piezas metálicas de precisión para clientes de distintos sectores.
+          </p>
+        </div>
+
+        <figure class="bg-slate-200 rounded-xl overflow-hidden shadow-lg">
+          <img
+            src="assets/taller.svg"
+            alt="Imagen de IA de un taller industrial con tornos CNC, fresadoras y trabajadores"
+            class="w-full h-auto"
+          >
+          <figcaption class="px-4 py-3 text-xs text-slate-600 bg-white">
+            Imagen generada por IA: interior ficticio de un taller industrial.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- QUÉ FABRICAMOS -->
+    <section class="bg-white border-y border-slate-200">
+      <div class="max-w-5xl mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-slate-900">¿Qué fabricamos?</h2>
+        <p class="mt-4 text-lg text-slate-600 max-w-3xl">
+          Fabricamos piezas a plano para otras empresas. Cada pieza se mide y se
+          controla para cumplir las cotas del dibujo técnico.
+        </p>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          <p class="rounded-lg bg-slate-100 px-5 py-4 font-semibold text-slate-800">Ejes</p>
+          <p class="rounded-lg bg-slate-100 px-5 py-4 font-semibold text-slate-800">Engranajes</p>
+          <p class="rounded-lg bg-slate-100 px-5 py-4 font-semibold text-slate-800">Soportes</p>
+          <p class="rounded-lg bg-slate-100 px-5 py-4 font-semibold text-slate-800 sm:col-span-2 lg:col-span-2">
+            Piezas metálicas personalizadas
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTORES -->
+    <section class="max-w-5xl mx-auto px-4 py-12">
+      <h2 class="text-3xl font-bold text-slate-900">Sectores a los que damos servicio</h2>
+      <p class="mt-4 text-lg text-slate-600">
+        Nuestras piezas forman parte de máquinas y equipos de tres sectores:
+      </p>
+      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="text-3xl" aria-hidden="true">🚗</div>
+          <h3 class="mt-3 text-xl font-bold">Automoción</h3>
+          <p class="mt-2 text-slate-600">Piezas para vehículos y sistemas de transporte.</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="text-3xl" aria-hidden="true">✈️</div>
+          <h3 class="mt-3 text-xl font-bold">Aeronáutica</h3>
+          <p class="mt-2 text-slate-600">Componentes de precisión para equipos de aviación.</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="text-3xl" aria-hidden="true">⚡</div>
+          <h3 class="mt-3 text-xl font-bold">Energía</h3>
+          <p class="mt-2 text-slate-600">Piezas para instalaciones y equipos energéticos.</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="text-3xl" aria-hidden="true">⚙️</div>
+          <h3 class="mt-3 text-xl font-bold">Maquinaria industrial</h3>
+          <p class="mt-2 text-slate-600">Componentes para máquinas y procesos industriales.</p>
+        </article>
+      </div>
+    </section>
   </main>
 
   <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
