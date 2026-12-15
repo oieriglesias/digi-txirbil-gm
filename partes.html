@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Partes de trabajo</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
   <header class="bg-slate-900 text-white">
@@ -35,8 +36,42 @@
   </header>
 
   <main class="flex-1">
+    <section class="page-hero max-w-5xl mx-auto px-4 py-12">
+      <p class="uppercase tracking-widest text-sm font-semibold text-amber-600">
+        Digitalización del trabajo
+      </p>
+      <h1 class="text-4xl md:text-5xl font-bold mt-3">Partes de trabajo</h1>
+      <p class="mt-5 text-lg max-w-3xl">
+        Sustituir las hojas de papel por un formulario sencillo, rápido y
+        disponible desde una tablet del taller.
+      </p>
+    </section>
+
     <section class="max-w-5xl mx-auto px-4 py-12">
-      <h1 class="text-4xl font-bold text-slate-900">Partes de trabajo</h1>
+      <h2 class="text-3xl font-bold">El proceso en tres pasos</h2>
+      <p class="mt-4 text-lg text-slate-600">
+        Así se pasaría de una hoja escrita a mano a un parte digital.
+      </p>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <article class="border border-slate-200 bg-slate-50 p-6">
+          <div class="text-3xl" aria-hidden="true">📝</div>
+          <p class="mt-4 text-sm font-semibold text-amber-600">Paso 1</p>
+          <h3 class="mt-2 text-xl font-bold">Rellenar</h3>
+          <p class="mt-3 text-slate-600">El operario introduce máquina, tarea, piezas y incidencias.</p>
+        </article>
+        <article class="border border-slate-200 bg-slate-50 p-6">
+          <div class="text-3xl" aria-hidden="true">☁️</div>
+          <p class="mt-4 text-sm font-semibold text-amber-600">Paso 2</p>
+          <h3 class="mt-2 text-xl font-bold">Guardar</h3>
+          <p class="mt-3 text-slate-600">El formulario envía la respuesta a una hoja de cálculo.</p>
+        </article>
+        <article class="border border-slate-200 bg-slate-50 p-6">
+          <div class="text-3xl" aria-hidden="true">📊</div>
+          <p class="mt-4 text-sm font-semibold text-amber-600">Paso 3</p>
+          <h3 class="mt-2 text-xl font-bold">Consultar</h3>
+          <p class="mt-3 text-slate-600">La oficina puede ver los últimos partes sin esperar.</p>
+        </article>
+      </div>
     </section>
   </main>
 

@@ -1,0 +1,221 @@
+:root {
+  --navy: #0f172a;
+  --steel: #334155;
+  --amber: #f59e0b;
+  --amber-light: #fef3c7;
+  --paper: #f8fafc;
+  --muted: #64748b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top right, rgba(245, 158, 11, 0.09), transparent 28rem),
+    var(--paper);
+  color: var(--steel);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body > header {
+  background: linear-gradient(110deg, var(--navy), #1e293b);
+  border-bottom: 4px solid var(--amber);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.18);
+}
+
+body > header > div {
+  max-width: 1120px;
+}
+
+body > header a {
+  text-decoration: none;
+}
+
+body > header nav a {
+  border-radius: 0.55rem;
+  padding: 0.45rem 0.65rem;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+body > header nav a:hover {
+  background: rgba(245, 158, 11, 0.14);
+  color: #fbbf24;
+}
+
+body > header nav a[aria-current="page"] {
+  background: var(--amber);
+  color: var(--navy);
+}
+
+details summary {
+  list-style: none;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 0.55rem;
+  padding: 0.45rem 0.75rem;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] summary {
+  background: var(--amber);
+  color: var(--navy);
+}
+
+details nav {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+main > section.page-hero {
+  position: relative;
+  overflow: hidden;
+  max-width: 1120px;
+  margin: 2.25rem auto;
+  padding: 3rem;
+  border-radius: 1.5rem;
+  background: linear-gradient(125deg, var(--navy), #27354a);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.22);
+}
+
+main > section.page-hero::after {
+  content: "";
+  position: absolute;
+  right: -5rem;
+  bottom: -8rem;
+  width: 18rem;
+  height: 18rem;
+  border: 2.5rem solid rgba(245, 158, 11, 0.16);
+  border-radius: 50%;
+}
+
+main > section.page-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+main > section.page-hero h1 {
+  color: white;
+  line-height: 1.08;
+}
+
+main > section.page-hero p {
+  color: #dbeafe;
+}
+
+main > section.page-hero p.text-amber-600 {
+  color: #fbbf24;
+}
+
+main > section.page-hero figure {
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 1.25rem;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.24);
+}
+
+main > section.page-hero figcaption {
+  background: rgba(255, 255, 255, 0.94);
+}
+
+main > section:not(.page-hero) {
+  max-width: 1120px;
+  margin: 2rem auto;
+  padding: 3rem;
+  border-radius: 1.5rem;
+  background: white;
+  box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+}
+
+main > section.bg-white {
+  max-width: none;
+  margin: 2rem 0;
+  padding: 0;
+  border-radius: 0;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+  background: white;
+  box-shadow: none;
+}
+
+main > section.bg-white > div {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+}
+
+main > section h2 {
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+main article {
+  border-color: #e2e8f0;
+  border-radius: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+main article:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.12);
+}
+
+main article h3 {
+  color: var(--navy);
+}
+
+main table {
+  min-width: 760px;
+}
+
+main table thead {
+  background: var(--navy);
+}
+
+main table tbody tr:hover {
+  background: #fffbeb;
+}
+
+main table td,
+main table th {
+  vertical-align: top;
+}
+
+body > footer {
+  margin-top: 2rem;
+  background: var(--navy);
+  border-top: 4px solid var(--amber);
+}
+
+@media (max-width: 767px) {
+  main > section.page-hero,
+  main > section:not(.page-hero) {
+    margin: 1rem;
+    padding: 1.5rem;
+    border-radius: 1.1rem;
+  }
+
+  main > section.bg-white {
+    margin: 1rem 0;
+    padding: 0;
+    border-radius: 0;
+  }
+
+  main > section.bg-white > div {
+    padding: 2rem 1rem;
+  }
+
+  main > section.page-hero {
+    padding-top: 2.25rem;
+    padding-bottom: 2.25rem;
+  }
+
+  main > section.page-hero h1 {
+    font-size: 2.25rem;
+  }
+
+  main > section h2 {
+    font-size: 1.75rem;
+  }
+}
